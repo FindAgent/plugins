@@ -1,0 +1,10 @@
+{
+  "name": "karaoke-subtitles",
+  "version": "0.1.0+e5",
+  "description": "Turn an SRT or VTT file into word-by-word karaoke subtitles, watch them play in the chat, and get the ASS file with honest timing labels.",
+  "mcpServers": {
+    "findagent-karaoke-subtitles": {
+      "httpUrl": "https://mcp.findagent.cloud/agents/karaoke-subtitles"
+    }
+  }
+}

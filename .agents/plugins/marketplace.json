@@ -62,6 +62,20 @@
       "category": "Productivity"
     },
     {
+      "name": "karaoke-subtitles",
+      "description": "Turn an SRT or VTT file into word-by-word karaoke subtitles, watch them play in the chat, and get the ASS file with honest timing labels.",
+      "version": "0.1.0+e5",
+      "source": {
+        "source": "local",
+        "path": "./plugins/karaoke-subtitles"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "landing-page-slop-auditor",
       "description": "Paste page HTML, get 9 AI-slop UI checks with rule ID, line and reason for founders and agencies. No invented findings.",
       "version": "0.1.0+e5",

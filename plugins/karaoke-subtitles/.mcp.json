@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "findagent-karaoke-subtitles": {
+      "type": "http",
+      "url": "https://mcp.findagent.cloud/agents/karaoke-subtitles"
+    }
+  }
+}
