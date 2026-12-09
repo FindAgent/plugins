@@ -259,7 +259,7 @@
     },
     {
       "name": "mobile-code-reviewer",
-      "description": "Reviews a mobile change with severities that still mean something.",
+      "description": "Reviews a mobile change and ranks each finding by severity.",
       "version": "0.4.5+e5",
       "source": {
         "source": "local",
@@ -301,7 +301,7 @@
     },
     {
       "name": "mobile-knowledge-librarian",
-      "description": "Keeps a team's written knowledge findable instead of merely large.",
+      "description": "Organises a team's written knowledge so it can be found.",
       "version": "0.3.4+e5",
       "source": {
         "source": "local",
@@ -329,7 +329,7 @@
     },
     {
       "name": "mobile-security-checker",
-      "description": "Finds the security defects that pass a code review and a green build.",
+      "description": "Checks a mobile change for security defects.",
       "version": "0.4.6+e5",
       "source": {
         "source": "local",
