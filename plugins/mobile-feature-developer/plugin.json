@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-feature-developer",
-  "version": "0.4.5+e5",
+  "version": "0.4.5+e6",
   "description": "The file-level plan you approve before anyone opens an editor.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-feature-developer",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/mobile-feature-developer",

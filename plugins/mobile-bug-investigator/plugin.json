@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-bug-investigator",
-  "version": "0.3.5+e5",
+  "version": "0.3.5+e6",
   "description": "Turns a fuzzy bug report into a scoped investigation and a planner brief.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-bug-investigator",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/mobile-bug-investigator",

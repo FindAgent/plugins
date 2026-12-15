@@ -1,7 +1,7 @@
 {
   "name": "mobile-security-checker",
-  "version": "0.4.6+e5",
-  "description": "Finds the security defects that pass a code review and a green build.",
+  "version": "0.4.6+e6",
+  "description": "Checks a mobile change for security defects.",
   "mcpServers": {
     "findagent-mobile-security-checker": {
       "httpUrl": "https://mcp.findagent.cloud/agents/mobile-security-checker"

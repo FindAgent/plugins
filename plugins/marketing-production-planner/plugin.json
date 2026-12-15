@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "marketing-production-planner",
-  "version": "0.2.12+e5",
+  "version": "0.2.12+e6",
   "description": "Turns your script pack into a costed production plan with work tracks and shoot briefs. Nothing gets spent without your approval.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/marketing-production-planner",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/marketing-production-planner",

@@ -1,9 +1,9 @@
 {
   "name": "pdf-concept-map-agent",
-  "version": "0.1.0+e5",
+  "version": "0.1.0+e6",
   "description": "Paste text from up to 10 PDFs and get a concept map for analysts and students, with every link quoted or marked inferred.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/pdf-concept-map-agent",
   "keywords": [
@@ -14,5 +14,7 @@
     "documents",
     "provenance",
     "pdf-text"
-  ]
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

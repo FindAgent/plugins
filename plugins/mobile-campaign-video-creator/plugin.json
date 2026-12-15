@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-campaign-video-creator",
-  "version": "0.3.4+e5",
+  "version": "0.3.4+e6",
   "description": "Plans an install ad that only claims what the product actually did.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-campaign-video-creator",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/mobile-campaign-video-creator",

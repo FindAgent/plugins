@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-app-planner",
-  "version": "0.3.5+e5",
+  "version": "0.3.5+e6",
   "description": "Turns a vague mobile feature request into a spec with a real scope boundary.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-app-planner",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/mobile-app-planner",

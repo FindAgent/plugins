@@ -1,9 +1,9 @@
 {
   "name": "script-timer-teleprompter",
-  "version": "0.1.0+e5",
+  "version": "0.1.0+e6",
   "description": "Estimate your script's read time per section against a target, then read it on an in-chat teleprompter at that same adjustable pace.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/script-timer-teleprompter",
   "keywords": [
@@ -14,5 +14,7 @@
     "video-creators",
     "read-time",
     "speech-pace"
-  ]
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

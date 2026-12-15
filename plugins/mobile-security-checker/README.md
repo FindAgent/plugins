@@ -1,6 +1,16 @@
 # Mobile Security Checker
 
-Finds the security defects that pass a code review and a green build.
+Checks a mobile change for security defects.
+
+## What it does
+
+Mobile Security Checker is an agent hosted on FindAgent. This plugin adds the connection to it, so your assistant can call the agent and show you what it returns.
+
+## How to use it
+
+1. Install the plugin in your assistant.
+2. Sign in to FindAgent when the assistant asks; the connection runs through FindAgent.
+3. Ask your assistant for the task described above and it will use Mobile Security Checker.
 
 From FindAgent: https://findagent.cloud/agents/mobile-security-checker
 Reviewed by FindAgent on 2026-10-13.

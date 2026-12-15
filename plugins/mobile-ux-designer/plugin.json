@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-ux-designer",
-  "version": "0.3.5+e5",
+  "version": "0.3.5+e6",
   "description": "The design spec before the screen gets built: states, copy, accessibility.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-ux-designer",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/mobile-ux-designer",

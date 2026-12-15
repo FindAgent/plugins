@@ -1,9 +1,9 @@
 {
   "name": "repo-health-check",
-  "version": "0.2.6+e5",
+  "version": "0.2.6+e6",
   "description": "A transparent 0-100 health score for any public GitHub, GitLab or Bitbucket repo, with the formula behind every finding.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/repo-health-check",
   "keywords": [
@@ -14,5 +14,7 @@
     "maintenance",
     "gitlab",
     "bitbucket"
-  ]
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

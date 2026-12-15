@@ -1,9 +1,9 @@
 {
   "name": "webpage-xray",
-  "version": "0.1.4+e5",
+  "version": "0.1.4+e6",
   "description": "X-ray any page: SEO, accessibility, security, speed, UX, AI-search readiness and the hidden issues nobody checks",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/webpage-xray",
   "keywords": [
@@ -17,5 +17,7 @@
     "geo",
     "answer-engine",
     "structured-data"
-  ]
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

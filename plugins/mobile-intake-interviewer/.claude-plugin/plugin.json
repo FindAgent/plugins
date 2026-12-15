@@ -1,9 +1,11 @@
 {
   "name": "mobile-intake-interviewer",
-  "version": "0.3.5+e5",
+  "version": "0.3.5+e6",
   "description": "Runs the intake interview one question at a time and freezes the brief.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
-  "homepage": "https://findagent.cloud/agents/mobile-intake-interviewer"
+  "homepage": "https://findagent.cloud/agents/mobile-intake-interviewer",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

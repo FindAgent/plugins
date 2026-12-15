@@ -1,9 +1,11 @@
 {
   "name": "mobile-code-reviewer",
-  "version": "0.4.5+e5",
-  "description": "Reviews a mobile change with severities that still mean something.",
+  "version": "0.4.5+e6",
+  "description": "Reviews a mobile change and ranks each finding by severity.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
-  "homepage": "https://findagent.cloud/agents/mobile-code-reviewer"
+  "homepage": "https://findagent.cloud/agents/mobile-code-reviewer",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

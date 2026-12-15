@@ -1,9 +1,9 @@
 {
   "name": "ai-slop-editor",
-  "version": "0.1.1+e5",
+  "version": "0.1.1+e6",
   "description": "Flags AI-sounding patterns in English or Turkish text with the rule and exact span, then has your model fix them without adding facts.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/ai-slop-editor",
   "keywords": [
@@ -15,5 +15,7 @@
     "ai-writing",
     "turkish",
     "content"
-  ]
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

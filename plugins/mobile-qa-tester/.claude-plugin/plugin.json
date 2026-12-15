@@ -1,9 +1,11 @@
 {
   "name": "mobile-qa-tester",
-  "version": "0.3.5+e5",
+  "version": "0.3.5+e6",
   "description": "Finds what your change left untested, and the device cases nobody runs.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
-  "homepage": "https://findagent.cloud/agents/mobile-qa-tester"
+  "homepage": "https://findagent.cloud/agents/mobile-qa-tester",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy"
 }

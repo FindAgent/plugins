@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cold-email-drafter",
-  "version": "0.1.0+e5",
+  "version": "0.1.0+e6",
   "description": "Finds local businesses, grounds a 3-email cold outreach draft in a real detail from their site, and gate-checks it before you send.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/cold-email-drafter",
   "keywords": [
@@ -15,6 +15,7 @@
     "local-business",
     "turkish"
   ],
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/cold-email-drafter",

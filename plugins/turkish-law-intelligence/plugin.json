@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "turkish-law-intelligence",
-  "version": "0.4.7+e5",
+  "version": "0.4.7+e6",
   "description": "Turkish-law research and drafting skills with deterministic calculation and official-source tools.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/turkish-law-intelligence",
   "keywords": [
@@ -24,6 +24,7 @@
     "enforcement-law",
     "legal-calculations"
   ],
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/turkish-law-intelligence",

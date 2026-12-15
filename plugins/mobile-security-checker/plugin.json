@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-security-checker",
-  "version": "0.4.6+e5",
-  "description": "Finds the security defects that pass a code review and a green build.",
+  "version": "0.4.6+e6",
+  "description": "Checks a mobile change for security defects.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-security-checker",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/mobile-security-checker",

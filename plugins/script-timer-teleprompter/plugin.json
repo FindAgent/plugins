@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "script-timer-teleprompter",
-  "version": "0.1.0+e5",
+  "version": "0.1.0+e6",
   "description": "Estimate your script's read time per section against a target, then read it on an in-chat teleprompter at that same adjustable pace.",
   "author": {
-    "name": "kata-team"
+    "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/script-timer-teleprompter",
   "keywords": [
@@ -16,6 +16,7 @@
     "read-time",
     "speech-pace"
   ],
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/script-timer-teleprompter",
