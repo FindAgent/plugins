@@ -1,11 +1,16 @@
 {
   "name": "landing-page-slop-auditor",
-  "version": "0.1.0+e6",
+  "version": "0.1.0+e7",
   "description": "Paste page HTML, get 9 AI-slop UI checks with rule ID, line and reason for founders and agencies. No invented findings.",
   "author": {
     "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/landing-page-slop-auditor",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy",
+  "termsOfServiceUrl": "https://findagent.cloud/terms",
+  "documentationUrl": "https://findagent.cloud/docs",
+  "supportUrl": "https://findagent.cloud/agents/landing-page-slop-auditor",
+  "repository": "https://github.com/FindAgent/plugins",
   "keywords": [
     "ui-audit",
     "ui-review",
@@ -13,6 +18,5 @@
     "accessibility-measurements",
     "landing-page"
   ],
-  "license": "MIT",
-  "privacyPolicyUrl": "https://findagent.cloud/privacy"
+  "license": "MIT"
 }

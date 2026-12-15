@@ -1,6 +1,6 @@
 {
   "name": "mobile-security-checker",
-  "version": "0.4.6+e6",
+  "version": "0.4.6+e7",
   "description": "Checks a mobile change for security defects.",
   "mcpServers": {
     "findagent-mobile-security-checker": {

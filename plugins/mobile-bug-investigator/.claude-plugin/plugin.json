@@ -1,11 +1,15 @@
 {
   "name": "mobile-bug-investigator",
-  "version": "0.3.5+e6",
+  "version": "0.3.5+e7",
   "description": "Turns a fuzzy bug report into a scoped investigation and a planner brief.",
   "author": {
     "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/mobile-bug-investigator",
-  "license": "MIT",
-  "privacyPolicyUrl": "https://findagent.cloud/privacy"
+  "privacyPolicyUrl": "https://findagent.cloud/privacy",
+  "termsOfServiceUrl": "https://findagent.cloud/terms",
+  "documentationUrl": "https://findagent.cloud/docs",
+  "supportUrl": "https://findagent.cloud/agents/mobile-bug-investigator",
+  "repository": "https://github.com/FindAgent/plugins",
+  "license": "MIT"
 }

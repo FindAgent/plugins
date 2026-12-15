@@ -1,6 +1,6 @@
 {
   "name": "listing-asset-studio",
-  "version": "0.7.1+e6",
+  "version": "0.7.1+e7",
   "description": "Turns your agent's listing copy into a family-style logo and visual-first screenshots, as PNG. Every word and number comes from you.",
   "mcpServers": {
     "findagent-listing-asset-studio": {

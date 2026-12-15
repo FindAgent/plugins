@@ -1,6 +1,6 @@
 {
   "name": "mobile-code-reviewer",
-  "version": "0.4.5+e6",
+  "version": "0.4.5+e7",
   "description": "Reviews a mobile change and ranks each finding by severity.",
   "mcpServers": {
     "findagent-mobile-code-reviewer": {

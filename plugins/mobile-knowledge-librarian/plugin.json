@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mobile-knowledge-librarian",
-  "version": "0.3.4+e6",
+  "version": "0.3.4+e7",
   "description": "Organises a team's written knowledge so it can be found.",
   "author": {
     "name": "FindAgent"

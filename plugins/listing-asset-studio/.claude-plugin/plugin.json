@@ -1,11 +1,16 @@
 {
   "name": "listing-asset-studio",
-  "version": "0.7.1+e6",
+  "version": "0.7.1+e7",
   "description": "Turns your agent's listing copy into a family-style logo and visual-first screenshots, as PNG. Every word and number comes from you.",
   "author": {
     "name": "fatihkata"
   },
   "homepage": "https://findagent.cloud/agents/listing-asset-studio",
+  "privacyPolicyUrl": "https://findagent.cloud/privacy",
+  "termsOfServiceUrl": "https://findagent.cloud/terms",
+  "documentationUrl": "https://findagent.cloud/docs",
+  "supportUrl": "https://findagent.cloud/agents/listing-asset-studio",
+  "repository": "https://github.com/FindAgent/plugins",
   "keywords": [
     "logo",
     "screenshots",
@@ -17,6 +22,5 @@
     "svg",
     "design-system",
     "mcp"
-  ],
-  "privacyPolicyUrl": "https://findagent.cloud/privacy"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "mobile-knowledge-librarian",
-  "version": "0.3.4+e6",
+  "version": "0.3.4+e7",
   "description": "Organises a team's written knowledge so it can be found.",
   "mcpServers": {
     "findagent-mobile-knowledge-librarian": {

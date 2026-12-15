@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "3d-short-film-director",
-  "version": "0.1.0+e6",
+  "version": "0.1.0+e7",
   "description": "AI agent that turns your idea into a 3D cartoon scene: scene brief, shot list and a finished mp4 for creators and brands.",
   "author": {
     "name": "fatihkata"

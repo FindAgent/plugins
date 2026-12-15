@@ -1,11 +1,15 @@
 {
   "name": "marketing-hook-writer",
-  "version": "0.2.12+e6",
+  "version": "0.2.12+e7",
   "description": "Hooks, proof and CTAs built from real customer quotes as mix-and-match pieces, so one shoot becomes many ad variants.",
   "author": {
     "name": "FindAgent"
   },
   "homepage": "https://findagent.cloud/agents/marketing-hook-writer",
-  "license": "MIT",
-  "privacyPolicyUrl": "https://findagent.cloud/privacy"
+  "privacyPolicyUrl": "https://findagent.cloud/privacy",
+  "termsOfServiceUrl": "https://findagent.cloud/terms",
+  "documentationUrl": "https://findagent.cloud/docs",
+  "supportUrl": "https://findagent.cloud/agents/marketing-hook-writer",
+  "repository": "https://github.com/FindAgent/plugins",
+  "license": "MIT"
 }
