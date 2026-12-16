@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "landing-page-slop-auditor",
-  "version": "0.1.0+e8",
+  "version": "0.1.0+e7",
   "description": "Paste page HTML, get 9 AI-slop UI checks with rule ID, line and reason for founders and agencies. No invented findings.",
   "author": {
     "name": "FindAgent"
