@@ -8,7 +8,7 @@
     {
       "name": "3d-short-film-director",
       "description": "AI agent that turns your idea into a 3D cartoon scene: scene brief, shot list and a finished mp4 for creators and brands.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e9",
       "source": "./plugins/3d-short-film-director"
     },
     {
@@ -20,7 +20,7 @@
     {
       "name": "clay-animation-director",
       "description": "AI agent that turns your idea into a claymation shot list, locked clay character and stop-motion prompts for any AI video tool.",
-      "version": "0.2.0+e8",
+      "version": "0.2.0+e9",
       "source": "./plugins/clay-animation-director"
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "listing-asset-studio",
       "description": "Turns your agent's listing copy into a family-style logo and visual-first screenshots, as PNG. Every word and number comes from you.",
-      "version": "0.7.1+e8",
+      "version": "0.7.1+e9",
       "source": "./plugins/listing-asset-studio"
     },
     {
@@ -182,7 +182,7 @@
     {
       "name": "social-content-director",
       "description": "Turn one idea into a ready-to-shoot Reel, TikTok or Short: hooks, scene-by-scene script, sound and caption.",
-      "version": "0.3.0+e8",
+      "version": "0.3.0+e9",
       "source": "./plugins/social-content-director"
     },
     {
@@ -200,7 +200,7 @@
     {
       "name": "yc-pitch-deck-agent",
       "description": "Turns startup facts into a YC-style 10-slide deck spec and review; the PPTX is built by your client's PPTX skill. Never invents numbers.",
-      "version": "0.3.1+e8",
+      "version": "0.3.1+e9",
       "source": "./plugins/yc-pitch-deck-agent"
     }
   ],

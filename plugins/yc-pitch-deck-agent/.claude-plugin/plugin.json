@@ -1,6 +1,6 @@
 {
   "name": "yc-pitch-deck-agent",
-  "version": "0.3.1+e8",
+  "version": "0.3.1+e9",
   "description": "Turns startup facts into a YC-style 10-slide deck spec and review; the PPTX is built by your client's PPTX skill. Never invents numbers.",
   "author": {
     "name": "fatihkata"
@@ -10,5 +10,6 @@
   "termsOfServiceUrl": "https://findagent.cloud/terms",
   "documentationUrl": "https://findagent.cloud/docs",
   "supportUrl": "https://findagent.cloud/agents/yc-pitch-deck-agent",
-  "repository": "https://github.com/FindAgent/plugins"
+  "repository": "https://github.com/FindAgent/plugins",
+  "license": "MIT"
 }

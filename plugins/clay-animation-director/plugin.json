@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clay-animation-director",
-  "version": "0.2.0+e8",
+  "version": "0.2.0+e9",
   "description": "AI agent that turns your idea into a claymation shot list, locked clay character and stop-motion prompts for any AI video tool.",
   "author": {
     "name": "fatihkata"
   },
   "homepage": "https://findagent.cloud/agents/clay-animation-director",
+  "license": "MIT",
   "extensions": {
     "cloud.findagent": {
       "agent": "https://findagent.cloud/agents/clay-animation-director",
