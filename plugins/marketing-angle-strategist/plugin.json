@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "marketing-angle-strategist",
-  "version": "0.2.10+e7",
+  "version": "0.2.10+e8",
   "description": "Turns your research into a ranked list of ad angles, each scored out of 100 with the math shown and weak claims removed.",
   "author": {
     "name": "FindAgent"

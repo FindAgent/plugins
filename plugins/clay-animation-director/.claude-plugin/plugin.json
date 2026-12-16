@@ -1,6 +1,6 @@
 {
   "name": "clay-animation-director",
-  "version": "0.2.0+e7",
+  "version": "0.2.0+e8",
   "description": "AI agent that turns your idea into a claymation shot list, locked clay character and stop-motion prompts for any AI video tool.",
   "author": {
     "name": "fatihkata"

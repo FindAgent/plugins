@@ -1,6 +1,6 @@
 {
   "name": "marketing-hook-writer",
-  "version": "0.2.12+e7",
+  "version": "0.2.12+e8",
   "description": "Hooks, proof and CTAs built from real customer quotes as mix-and-match pieces, so one shoot becomes many ad variants.",
   "mcpServers": {
     "findagent-marketing-hook-writer": {

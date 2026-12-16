@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ai-slop-editor",
-  "version": "0.1.1+e7",
+  "version": "0.1.1+e8",
   "description": "Flags AI-sounding patterns in English or Turkish text with the rule and exact span, then has your model fix them without adding facts.",
   "author": {
     "name": "FindAgent"

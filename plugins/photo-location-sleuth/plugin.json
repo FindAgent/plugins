@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "photo-location-sleuth",
-  "version": "0.1.0+e7",
+  "version": "0.1.0+e8",
   "description": "Where was this photo taken? Metadata, visible clues and sun angle, with an evidence-capped radius, a reasoning ledger and privacy limits.",
   "author": {
     "name": "FindAgent"

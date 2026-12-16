@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cold-email-drafter",
-  "version": "0.1.0+e7",
+  "version": "0.1.0+e8",
   "description": "Finds local businesses, grounds a 3-email cold outreach draft in a real detail from their site, and gate-checks it before you send.",
   "author": {
     "name": "FindAgent"

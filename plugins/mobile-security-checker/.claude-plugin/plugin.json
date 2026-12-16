@@ -1,6 +1,6 @@
 {
   "name": "mobile-security-checker",
-  "version": "0.4.6+e7",
+  "version": "0.4.6+e8",
   "description": "Checks a mobile change for security defects.",
   "author": {
     "name": "FindAgent"
