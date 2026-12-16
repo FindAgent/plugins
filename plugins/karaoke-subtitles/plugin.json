@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "karaoke-subtitles",
-  "version": "0.1.0+e8",
+  "version": "0.1.0+e7",
   "description": "Turn an SRT or VTT file into word-by-word karaoke subtitles, watch them play in the chat, and get the ASS file with honest timing labels.",
   "author": {
     "name": "FindAgent"
