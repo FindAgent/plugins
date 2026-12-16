@@ -1,6 +1,6 @@
 {
   "name": "pdf-concept-map-agent",
-  "version": "0.1.0+e8",
+  "version": "0.1.0+e7",
   "description": "Paste text from up to 10 PDFs and get a concept map for analysts and students, with every link quoted or marked inferred.",
   "mcpServers": {
     "findagent-pdf-concept-map-agent": {
