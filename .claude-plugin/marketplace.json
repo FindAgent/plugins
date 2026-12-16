@@ -14,7 +14,7 @@
     {
       "name": "ai-slop-editor",
       "description": "Flags AI-sounding patterns in English or Turkish text with the rule and exact span, then has your model fix them without adding facts.",
-      "version": "0.1.1+e8",
+      "version": "0.1.1+e7",
       "source": "./plugins/ai-slop-editor"
     },
     {
@@ -26,19 +26,19 @@
     {
       "name": "cold-email-drafter",
       "description": "Finds local businesses, grounds a 3-email cold outreach draft in a real detail from their site, and gate-checks it before you send.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e7",
       "source": "./plugins/cold-email-drafter"
     },
     {
       "name": "karaoke-subtitles",
       "description": "Turn an SRT or VTT file into word-by-word karaoke subtitles, watch them play in the chat, and get the ASS file with honest timing labels.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e7",
       "source": "./plugins/karaoke-subtitles"
     },
     {
       "name": "landing-page-slop-auditor",
       "description": "Paste page HTML, get 9 AI-slop UI checks with rule ID, line and reason for founders and agencies. No invented findings.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e7",
       "source": "./plugins/landing-page-slop-auditor"
     },
     {
@@ -158,25 +158,25 @@
     {
       "name": "pdf-concept-map-agent",
       "description": "Paste text from up to 10 PDFs and get a concept map for analysts and students, with every link quoted or marked inferred.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e7",
       "source": "./plugins/pdf-concept-map-agent"
     },
     {
       "name": "photo-location-sleuth",
       "description": "Where was this photo taken? Metadata, visible clues and sun angle, with an evidence-capped radius, a reasoning ledger and privacy limits.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e7",
       "source": "./plugins/photo-location-sleuth"
     },
     {
       "name": "repo-health-check",
       "description": "A transparent 0-100 health score for any public GitHub, GitLab or Bitbucket repo, with the formula behind every finding.",
-      "version": "0.2.6+e8",
+      "version": "0.2.6+e7",
       "source": "./plugins/repo-health-check"
     },
     {
       "name": "script-timer-teleprompter",
       "description": "Estimate your script's read time per section against a target, then read it on an in-chat teleprompter at that same adjustable pace.",
-      "version": "0.1.0+e8",
+      "version": "0.1.0+e7",
       "source": "./plugins/script-timer-teleprompter"
     },
     {
@@ -194,7 +194,7 @@
     {
       "name": "webpage-xray",
       "description": "X-ray any page: SEO, accessibility, security, speed, UX, AI-search readiness and the hidden issues nobody checks",
-      "version": "0.1.4+e8",
+      "version": "0.1.4+e7",
       "source": "./plugins/webpage-xray"
     },
     {
