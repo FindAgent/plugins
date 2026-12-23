@@ -1,6 +1,6 @@
 {
   "name": "turkish-law-intelligence",
-  "version": "0.4.7+e8",
+  "version": "0.4.8+e8",
   "description": "Turkish-law research and drafting skills with deterministic calculation and official-source tools.",
   "mcpServers": {
     "findagent-turkish-law-intelligence": {

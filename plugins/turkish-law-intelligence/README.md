@@ -62,6 +62,6 @@ From FindAgent: https://findagent.cloud/agents/turkish-law-intelligence
 - Privacy policy: https://findagent.cloud/privacy
 - Support: https://findagent.cloud/agents/turkish-law-intelligence
 
-Reviewed by FindAgent on 2026-11-12.
+Reviewed by FindAgent on 2026-12-23.
 
 This plugin connects to the agent hosted on FindAgent; its parts run there.

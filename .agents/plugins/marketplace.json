@@ -428,7 +428,7 @@
     {
       "name": "turkish-law-intelligence",
       "description": "Turkish-law research and drafting skills with deterministic calculation and official-source tools.",
-      "version": "0.4.7+e8",
+      "version": "0.4.8+e8",
       "source": {
         "source": "local",
         "path": "./plugins/turkish-law-intelligence"
