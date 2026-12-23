@@ -38,7 +38,7 @@
     {
       "name": "landing-page-slop-auditor",
       "description": "Paste page HTML, get 9 AI-slop UI checks with rule ID, line and reason for founders and agencies. No invented findings.",
-      "version": "0.1.0+e7",
+      "version": "0.1.1+e8",
       "source": "./plugins/landing-page-slop-auditor"
     },
     {
