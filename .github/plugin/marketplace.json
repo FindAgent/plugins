@@ -26,7 +26,7 @@
     {
       "name": "cold-email-drafter",
       "description": "Finds local businesses, grounds a 3-email cold outreach draft in a real detail from their site, and gate-checks it before you send.",
-      "version": "0.1.0+e7",
+      "version": "0.1.2+e8",
       "source": "plugins/cold-email-drafter"
     },
     {
