@@ -164,7 +164,7 @@
     {
       "name": "photo-location-sleuth",
       "description": "Where was this photo taken? Metadata, visible clues and sun angle, with an evidence-capped radius, a reasoning ledger and privacy limits.",
-      "version": "0.1.0+e7",
+      "version": "0.1.1+e8",
       "source": "./plugins/photo-location-sleuth"
     },
     {
