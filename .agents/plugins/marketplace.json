@@ -386,7 +386,7 @@
     {
       "name": "repo-health-check",
       "description": "A transparent 0-100 health score for any public GitHub, GitLab or Bitbucket repo, with the formula behind every finding.",
-      "version": "0.2.6+e7",
+      "version": "0.2.7+e8",
       "source": {
         "source": "local",
         "path": "./plugins/repo-health-check"
@@ -442,7 +442,7 @@
     {
       "name": "webpage-xray",
       "description": "X-ray any page: SEO, accessibility, security, speed, UX, AI-search readiness and the hidden issues nobody checks",
-      "version": "0.1.4+e7",
+      "version": "0.1.5+e8",
       "source": {
         "source": "local",
         "path": "./plugins/webpage-xray"
