@@ -158,7 +158,7 @@
     {
       "name": "pdf-concept-map-agent",
       "description": "Paste text from up to 10 PDFs and get a concept map for analysts and students, with every link quoted or marked inferred.",
-      "version": "0.1.0+e7",
+      "version": "0.1.1+e8",
       "source": "plugins/pdf-concept-map-agent"
     },
     {
